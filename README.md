@@ -1,7 +1,7 @@
-# Linkpage
+# Links Page
 
-Клон Linktree: персональная страничка со ссылками на ресурсы человека.
+Linktree clone: a personal page with links to a person's resources.
 
-**Стек:** Python (FastAPI), PostgreSQL, Redis, Docker / docker-compose, Prometheus, GitHub Actions.
+**Stack:** Python (FastAPI), PostgreSQL, Redis, Docker / docker-compose, Prometheus, GitHub Actions.
 
     docker compose up --build
